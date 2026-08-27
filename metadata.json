@@ -1,0 +1,6 @@
+{
+  "name": "ClassiNote Admin",
+  "description": "Portail d'administration complet pour la gestion des élèves, classes, professeurs, notes, absences, finances et statistiques de Sainte-Marie Academy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
